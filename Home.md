@@ -1,1 +1,1 @@
-Welcome to the LotRMC-ReWorked-Chinese_localization wiki!
+欢迎来到LotRMC-ReWorked汉化指南!
